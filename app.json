@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "sample-app",
-    "slug": "sample-app",
+    "name": "tourism-app",
+    "slug": "tourism-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "sampleapp",
+    "scheme": "tourism-app",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
